@@ -43,7 +43,7 @@ This takes **10–15 minutes per customer**, and records can get lost or contain
 | Database | MySQL |
 | DB Connector | MySQL Connector JAR |
 | Server | Apache Tomcat |
-| Build Tool | Maven |
+|  Project Type | | Dynamic Web Project |
 
 ---
 
@@ -132,14 +132,6 @@ Step 4 → Payment Tracking : If unpaid, auto-reminders go out (Day 3 / 5 / 7)
 - ✅ Reduce errors — fully digital records
 - ✅ Improve customer satisfaction — live tracking + WhatsApp bill
 - ✅ Easy payment tracking — green/red status at a glance
-
----
-
-## 👩‍💻 Developer
-
-**Seema** — Full Stack Java Developer (Fresher)
-
-Built with hands-on experience in Java Web Development using Servlets, JSP, and MySQL.
 
 ---
 
